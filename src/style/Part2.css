@@ -1,0 +1,115 @@
+/* Container */
+.part2-container {
+    max-width: 1500px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 12px 35px rgba(16, 185, 129, 0.18);
+}
+
+/* Navbar */
+.parts-nav {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 30px;
+}
+
+.parts-nav a {
+    text-decoration: none;
+    padding: 10px 22px;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 15px;
+    color: #065f46;
+    background: greenyellow;
+    box-shadow: 0 6px 16px rgba(16, 185, 129, 0.25);
+    transition: all 0.3s ease;
+}
+
+.parts-nav a:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 22px rgba(16, 185, 129, 0.35);
+    background: darkgreen;
+    color: white;
+}
+
+.parts-nav a.active {
+    background: #22c55e;
+    color: white;
+    box-shadow: 0 8px 20px rgba(34, 197, 94, 0.5);
+}
+
+/* Content wrapper: flex 2 column */
+.content-wrapper {
+    display: flex;
+    gap: 40px;
+    justify-content: space-between;
+}
+
+/* Chap content */
+.content-left {
+    flex: 1;
+    min-width: 280px;
+    text-align: left;
+}
+
+/* O‘ng content */
+.content-right {
+    flex: 1;
+    min-width: 280px;
+    text-align: left;
+    background: #f0fdf4;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(16, 185, 129, 0.15);
+
+    /* Yangi: yashil ramka */
+    border: 2px solid #22c55e;
+}
+
+
+/* Headings */
+.content-left h3 {
+    margin-bottom: 15px;
+    font-size: 18px;
+    color: #065f46;
+}
+
+/* Responsive */
+@media (max-width: 800px) {
+    .content-wrapper {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .content-right {
+        width: 100%;
+    }
+}
+
+.content-right input {
+    width: 90px;
+    padding: 6px 8px;
+    margin: 0 6px;
+    border: none;
+    border-bottom: 2px solid #86efac;
+    outline: none;
+    font-size: 15px;
+    font-weight: 600;
+    text-align: center;
+    background: transparent;
+    transition: 0.3s;
+    color: #065f46;
+}
+
+.content-right input:focus{
+        border-bottom: 2px solid #22c55e;
+    background-color: #dcfce7;
+    border-radius: 6px 6px 0 0;
+}
+
+.content-right input:hover{
+    border-bottom: 2px solid #16a34a;
+}

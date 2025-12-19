@@ -1,0 +1,560 @@
+/* Body fon va umumiy font */
+body {
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    background: linear-gradient(
+        to right,
+        #bbf7d0,
+        #fef9c3,
+        #bfdbfe
+    );
+    color: #1f2937;
+    margin: 0;
+    padding: 0;
+}
+
+/* Asosiy konteyner */
+.div {
+    max-width: 1500px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 12px 35px rgba(16, 185, 129, 0.18);
+}
+
+h2 {
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 22px;
+    font-weight: 600;
+    color: #374151;
+}
+
+/* Topic block */
+.topik {
+    margin-top: 25px;
+    padding: 25px;
+    background: #f0fdf4;
+    border-radius: 14px;
+    border-left: 6px solid #22c55e;
+    transition: 0.3s;
+}
+
+/* Hover effekt */
+.topik:hover {
+    box-shadow: 0 10px 25px rgba(34, 197, 94, 0.25);
+}
+
+/* Sarlavha */
+.topik h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: rgb(7, 148, 7);
+}
+
+/* Matn */
+.topik p {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+/* Inputlar */
+.topik input {
+    width: 90px;
+    padding: 6px 8px;
+    margin: 0 6px;
+    border: none;
+    border-bottom: 2px solid #86efac;
+    outline: none;
+    font-size: 15px;
+    font-weight: 600;
+    text-align: center;
+    background: transparent;
+    transition: 0.3s;
+    color: #065f46;
+}
+
+/* Focus holati */
+.topik input:focus {
+    border-bottom: 2px solid #22c55e;
+    background-color: #dcfce7;
+    border-radius: 6px 6px 0 0;
+}
+
+/* Input hover */
+.topik input:hover {
+    border-bottom: 2px solid #16a34a;
+}
+
+/* Responsive (telefon uchun, 440px gacha) */
+@media (max-width: 440px) {
+    .div {
+        padding: 15px 20px;
+    }
+
+    .parts-nav {
+        flex-direction: column; /* vertikal qilish */
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 20px;
+    }
+
+    .parts-nav a {
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+
+    .topik input {
+        width: 60px;
+    }
+
+    h2 {
+        font-size: 15px;
+    }
+
+    .topik p {
+        font-size: 15px;
+    }
+
+    .topik h3 {
+        font-size: 20px;
+    }
+}
+
+/* ===== ASOSIY KONTEYNERLAR ===== */
+.part1-container,
+.part2-container,
+.part3-container,
+.part4-container,
+.part5-container,
+.results-container {
+    max-width: 1500px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 12px 35px rgba(16, 185, 129, 0.18);
+}
+
+/* Soddaroq Yashil Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 25px;
+  background: #10b981;
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
+  border-radius: 0 0 12px 12px;
+  margin-bottom: 30px;
+  border-bottom: 3px solid #059669;
+}
+
+.parts-nav {
+  display: flex;
+  gap: 8px;
+}
+
+.parts-nav button {
+  padding: 10px 20px;
+  border: none;
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.parts-nav button:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.parts-nav button.active {
+  background: white;
+  color: #10b981;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+.timer {
+  font-size: 18px;
+  font-weight: 700;
+  color: white;
+  background: rgba(0, 0, 0, 0.15);
+  padding: 8px 16px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.timer.danger {
+  background: #ef4444;
+  animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+  0% { opacity: 1; }
+  50% { opacity: 0.8; }
+  100% { opacity: 1; }
+}
+
+.retry-btn {
+  background: #3b82f6;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.2s ease;
+}
+
+.retry-btn:hover {
+  background: #2563eb;
+  transform: translateY(-1px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 12px;
+    padding: 15px;
+  }
+  
+  .parts-nav {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .parts-nav button {
+    padding: 8px 15px;
+    font-size: 13px;
+  }
+  
+  .timer, .retry-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
+/* ===== PART 1 STILLARI ===== */
+.topik {
+    margin-top: 25px;
+    padding: 25px;
+    background: #f0fdf4;
+    border-radius: 14px;
+    border-left: 6px solid #22c55e;
+}
+
+.topik h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: rgb(7, 148, 7);
+}
+
+.topik p {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.topik input {
+    width: 90px;
+    padding: 6px 8px;
+    margin: 0 6px;
+    border: none;
+    border-bottom: 2px solid #86efac;
+    outline: none;
+    font-size: 15px;
+    font-weight: 600;
+    text-align: center;
+    background: transparent;
+    transition: 0.3s;
+    color: #065f46;
+}
+
+.topik input:focus {
+    border-bottom: 2px solid #22c55e;
+    background-color: #dcfce7;
+    border-radius: 6px 6px 0 0;
+}
+
+.topik input:hover {
+    border-bottom: 2px solid #16a34a;
+}
+
+/* ===== PART 2-5 CONTENT WRAPPER ===== */
+.content-wrapper {
+    display: flex;
+    gap: 40px;
+    justify-content: space-between;
+}
+
+.content-left,
+.content-right {
+    flex: 1;
+    min-width: 300px;
+    text-align: left;
+}
+
+/* Headings */
+.content-left h3,
+.content-right h3,
+.content-right h4 {
+    margin-bottom: 20px;
+    color: #065f46;
+}
+
+/* ===== SAVOLLAR STILLARI (Part 4-5) ===== */
+.question {
+    background: #f0fdf4;
+    padding: 15px;
+    border-radius: 12px;
+    margin: 15px 0;
+    border-left: 4px solid #22c55e;
+}
+
+.question p {
+    font-weight: 600;
+    color: #065f46;
+    margin-bottom: 10px;
+}
+
+.question label {
+    display: flex;
+    align-items: center;
+    padding: 8px 10px;
+    margin: 5px 0;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: background 0.3s;
+}
+
+.question label:hover {
+    background: rgba(134, 239, 172, 0.3);
+}
+
+.question input[type="radio"],
+.question input[type="text"] {
+    margin-right: 10px;
+    accent-color: #22c55e;
+}
+
+.question input[type="text"] {
+    width: 100px;
+    padding: 6px 8px;
+    border: none;
+    border-bottom: 2px solid #86efac;
+    background: transparent;
+    color: #065f46;
+    font-weight: 500;
+}
+
+.question input[type="text"]:focus {
+    border-bottom: 2px solid #22c55e;
+    background-color: #dcfce7;
+    border-radius: 6px 6px 0 0;
+}
+
+/* ===== NATIJALAR SAHIFASI ===== */
+.results-container {
+    text-align: center;
+}
+
+.score-box {
+    background: linear-gradient(135deg, #22c55e, #16a34a);
+    color: white;
+    padding: 30px;
+    border-radius: 16px;
+    margin: 20px 0;
+    box-shadow: 0 8px 25px rgba(16, 185, 129, 0.4);
+}
+
+.score-box h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.score-box h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.success {
+    background: #86efac;
+    color: #065f46;
+    padding: 10px 20px;
+    border-radius: 8px;
+    display: inline-block;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.improve {
+    background: #fbbf24;
+    color: #78350f;
+    padding: 10px 20px;
+    border-radius: 8px;
+    display: inline-block;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.details {
+    margin-top: 20px;
+    overflow-x: auto;
+}
+
+.details table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.details th {
+    background: #22c55e;
+    color: white;
+    padding: 12px;
+    font-weight: 600;
+}
+
+.details td {
+    padding: 10px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.details tr:nth-child(even) {
+    background: #f8fafc;
+}
+
+/* ===== TUGMALAR ===== */
+.check-btn, .retry-btn {
+    padding: 12px 25px;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin: 15px;
+}
+
+.check-btn {
+    background: #22c55e;
+    color: white;
+    box-shadow: 0 6px 16px rgba(34, 197, 94, 0.4);
+}
+
+.check-btn:hover {
+    background: #16a34a;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 22px rgba(34, 197, 94, 0.35);
+}
+
+.retry-btn {
+    background: #fbbf24;
+    color: #78350f;
+    box-shadow: 0 6px 16px rgba(251, 191, 36, 0.4);
+}
+
+.retry-btn:hover {
+    background: #f59e0b;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 22px rgba(245, 158, 11, 0.35);
+}
+
+/* ===== MEDIA QUERIES ===== */
+@media (max-width: 1024px) {
+    .content-wrapper {
+        flex-direction: column;
+        gap: 30px;
+    }
+    
+    .part1-container,
+    .part2-container,
+    .part3-container,
+    .part4-container,
+    .part5-container,
+    .results-container {
+        margin: 20px;
+        padding: 25px;
+    }
+}
+
+@media (max-width: 768px) {
+    .parts-nav {
+        gap: 10px;
+    }
+    
+    .parts-nav a,
+    .parts-nav button {
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+    
+    .topik {
+        padding: 20px;
+    }
+    
+    .question {
+        padding: 12px;
+    }
+    
+    .score-box {
+        padding: 20px;
+    }
+    
+    .score-box h2 {
+        font-size: 24px;
+    }
+    
+    .score-box h3 {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 440px) {
+    .parts-nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 20px;
+    }
+    
+    .parts-nav a,
+    .parts-nav button {
+        padding: 8px 16px;
+        font-size: 14px;
+        width: 90%;
+    }
+    
+    .topik input {
+        width: 60px;
+    }
+    
+    .question input[type="text"] {
+        width: 70px;
+    }
+    
+    .check-btn, .retry-btn {
+        padding: 10px 20px;
+        font-size: 14px;
+        margin: 10px;
+    }
+    
+    .details th,
+    .details td {
+        padding: 8px;
+        font-size: 14px;
+    }
+}
